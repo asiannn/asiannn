@@ -2,11 +2,11 @@
 <a href="https://tame.gg">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="/assets/hero-dark.svg">
-    <img src="/assets/hero-light.svg" width="100%" alt="hey, i'm Andrew. advisor @ tesla. i build apps, make beats, and talk to claude a lot. a pixel truck drives past a city skyline.">
+    <img src="/assets/hero-light.svg" width="100%" alt="hey, i'm Andrew. i build apps, make beats, and talk to claude a lot. a pixel truck drives past a city skyline.">
   </picture>
 </a>
 
-i'm an advisor @ tesla in charlotte, nc. i build things for the web and the mac (proud claude user), mostly at **[tame.gg](https://tame.gg)**. before this i was COO @ lunarlabs, a game dev studio.
+i'm based in charlotte, nc. i build things for the web and the mac (proud claude user), mostly at **[tame.gg](https://tame.gg)**. i previously worked as an advisor @ tesla and COO @ lunarlabs, a game dev studio.
 
 <p align="center">
   <a href="https://tame.gg"><img src="/assets/site.svg" width="49%" alt="tame.gg: my main thing. apps, tools and a small team."></a>
