@@ -32,7 +32,7 @@ with the tame.gg team: **[Flavor](https://github.com/tame-gg/Flavor)**, **[Kestr
 | | |
 | --- | --- |
 | **(breaking) my pc** | AMD Ryzen 9 9950X3D, Nvidia GeForce RTX 5090, 128GB DDR5 CL30 @ 6000 MT/s, 7TB Gen 5 NVMe, 1250W PSU |
-| **(dropping) my macbook** | 14" M1 Pro MacBook Pro |
+| **(dropping) my macbook** | 16" M5 Pro MacBook Pro |
 | **making music** | FL Studio, Shure MV7+, ADAM T8Vs |
 
 </details>
